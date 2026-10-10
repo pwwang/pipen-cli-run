@@ -79,6 +79,7 @@ class PipenCliRunPlugin(AsyncCLIPlugin):
         for ns, epoint in self.entry_points.items():
             parser._subparsers_action.add_parser(
                 ns,
+                aliases=[] if "_" not in ns else [ns.replace("_", "-")],
                 help=get_short_summary(epoint.load().__doc__),
                 pre_parse=self._subsubparser_pre_parse,
             )
@@ -173,7 +174,7 @@ class PipenCliRunPlugin(AsyncCLIPlugin):
 
         from pipen_args import parser
 
-        nsmod_name = args.PROC_NAMESPACE
+        nsmod_name = args.PROC_NAMESPACE.replace("-", "_")
         pname = args.PROCESS_OR_PIPELINE
         if (
             type(self.entry_points[nsmod_name]).__name__ == "EntryPoint"
