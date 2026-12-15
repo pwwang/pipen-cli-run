@@ -1,0 +1,61 @@
+{
+ "repo": "pipen-cli-run",
+ "suite": {
+  "rc": 0,
+  "wall_s": 0.51,
+  "tail": "......                                                                   [100%]\n============================= slowest 5 durations ==============================\n0.04s call     tests/property/test_properties.py::test_exec_command_does_not_require_pipen_args_install\n0.03s call     tests/property/test_properties.py::test_short_summary_alias_and_first_paragraph\n0.03s call     tests/property/test_properties.py::test_missing_entry_points_exits_with_message\n0.02s call     tests/property/test_properties.py::test_module_scanning_ignores_callables_without_annotations\n0.02s call     tests/property/test_properties.py::test_proc_help_uses_docstring_short_summary\n6 passed in 0.30s",
+  "stderr": ""
+ },
+ "collect_missing": [],
+ "prefix_results": [
+  {
+   "nodeid": "tests/property/test_properties.py::test_short_summary_alias_and_first_paragraph",
+   "pre_fix_commit": "faa235a33348c0c0607f1df5fb9714c4d5dfda6c",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 1.3,
+   "tail": "=========================== short test summary info ============================\nFAILED tests/property/test_properties.py::test_short_summary_alias_and_first_paragraph\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 1.06s"
+  },
+  {
+   "nodeid": "tests/property/test_properties.py::test_proc_alias_registered_under_attribute_name",
+   "pre_fix_commit": "faa235a33348c0c0607f1df5fb9714c4d5dfda6c",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 1.4,
+   "tail": "=========================== short test summary info ============================\nFAILED tests/property/test_properties.py::test_proc_alias_registered_under_attribute_name\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 1.06s"
+  },
+  {
+   "nodeid": "tests/property/test_properties.py::test_module_scanning_ignores_callables_without_annotations",
+   "pre_fix_commit": "31fc17b13f9e406e9a74e459e48131716cb51f26",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.3,
+   "tail": "=========================== short test summary info ============================\nERROR tests/property/test_properties.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.13s"
+  },
+  {
+   "nodeid": "tests/property/test_properties.py::test_proc_help_uses_docstring_short_summary",
+   "pre_fix_commit": "935e0149da450fd893483e23773331904c598b92",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.3,
+   "tail": "=========================== short test summary info ============================\nERROR tests/property/test_properties.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.12s"
+  },
+  {
+   "nodeid": "tests/property/test_properties.py::test_missing_entry_points_exits_with_message",
+   "pre_fix_commit": "900702c77735f8af03c99c13839b7fb193326c0c",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 1.1,
+   "tail": "=========================== short test summary info ============================\nFAILED tests/property/test_properties.py::test_missing_entry_points_exits_with_message\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 0.84s"
+  },
+  {
+   "nodeid": "tests/property/test_properties.py::test_exec_command_does_not_require_pipen_args_install",
+   "pre_fix_commit": "32beffe147e029d73c3fc4afba9891d6ae1df619",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 1.5,
+   "tail": "=========================== short test summary info ============================\nFAILED tests/property/test_properties.py::test_exec_command_does_not_require_pipen_args_install\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 1.18s"
+  }
+ ],
+ "errors": []
+}
