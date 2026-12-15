@@ -1,0 +1,134 @@
+{
+ "repo": "pipen-cli-run",
+ "tests": [
+  {
+   "nodeid": "tests/property/test_properties.py::test_short_summary_alias_and_first_paragraph",
+   "invariant": "Short summaries return an 'Alias for `procname`' message when varname and procname differ, otherwise the docstring's first paragraph with normalized whitespace.",
+   "primary_fix": "a4c4e06a9dce0d244f9923d2db551e4a60aac49a",
+   "fix_commits": [
+    "a4c4e06a9dce0d244f9923d2db551e4a60aac49a"
+   ],
+   "pre_fix_commit": "faa235a33348c0c0607f1df5fb9714c4d5dfda6c",
+   "demonstrated": "confirmed: FAILED at pre-fix faa235a333"
+  },
+  {
+   "nodeid": "tests/property/test_properties.py::test_proc_alias_registered_under_attribute_name",
+   "invariant": "A Proc class exposed under a different module attribute name is registered under that attribute name with the help summary 'Alias for `procname`'.",
+   "primary_fix": "a4c4e06a9dce0d244f9923d2db551e4a60aac49a",
+   "fix_commits": [
+    "a4c4e06a9dce0d244f9923d2db551e4a60aac49a"
+   ],
+   "pre_fix_commit": "faa235a33348c0c0607f1df5fb9714c4d5dfda6c",
+   "demonstrated": "confirmed: FAILED at pre-fix faa235a333"
+  },
+  {
+   "nodeid": "tests/property/test_properties.py::test_module_scanning_ignores_callables_without_annotations",
+   "invariant": "Scanning a namespace for Proc and ProcGroup classes tolerates arbitrary callables lacking __annotations__ and ignores non-process attributes.",
+   "primary_fix": "b6399dec5b21a00054679030cdbe08487676169b",
+   "fix_commits": [
+    "b6399dec5b21a00054679030cdbe08487676169b"
+   ],
+   "pre_fix_commit": "31fc17b13f9e406e9a74e459e48131716cb51f26",
+   "demonstrated": "confirmed: ERRORED at pre-fix 31fc17b13f"
+  },
+  {
+   "nodeid": "tests/property/test_properties.py::test_proc_help_uses_docstring_short_summary",
+   "invariant": "Process help entries are populated with the docstring's first-paragraph short summary, trimmed and without later paragraphs.",
+   "primary_fix": "1c154af5458ddf0c1979c673f73df9fbe9f28acd",
+   "fix_commits": [
+    "1c154af5458ddf0c1979c673f73df9fbe9f28acd"
+   ],
+   "pre_fix_commit": "935e0149da450fd893483e23773331904c598b92",
+   "demonstrated": "confirmed: ERRORED at pre-fix 935e0149da"
+  },
+  {
+   "nodeid": "tests/property/test_properties.py::test_missing_entry_points_exits_with_message",
+   "invariant": "When no installed entry points match the pipen_cli_run group, running the command exits with status 1 and prints an explanatory message.",
+   "primary_fix": "25c6ee3360f30304eb8e2760ed7dfc61ae1abdf2",
+   "fix_commits": [
+    "25c6ee3360f30304eb8e2760ed7dfc61ae1abdf2"
+   ],
+   "pre_fix_commit": "900702c77735f8af03c99c13839b7fb193326c0c",
+   "demonstrated": "confirmed: FAILED at pre-fix 900702c777"
+  },
+  {
+   "nodeid": "tests/property/test_properties.py::test_exec_command_does_not_require_pipen_args_install",
+   "invariant": "Executing a plugin command succeeds when pipen_args has no install attribute, forwarding CLI args and starting the requested object.",
+   "primary_fix": "42a6d8e2ce1a5568dd8b8c5b2ed3ebcead832cc2",
+   "fix_commits": [
+    "42a6d8e2ce1a5568dd8b8c5b2ed3ebcead832cc2"
+   ],
+   "pre_fix_commit": "32beffe147e029d73c3fc4afba9891d6ae1df619",
+   "demonstrated": "confirmed: FAILED at pre-fix 32beffe147"
+  }
+ ],
+ "commits": [
+  {
+   "sha": "a4c4e06a9dce0d244f9923d2db551e4a60aac49a",
+   "date": "2026-08-07",
+   "subject": "fix: fix alias for procs in module",
+   "module": "pipen_cli_run/entry.py",
+   "kind": "code",
+   "test": "tests/property/test_properties.py::test_proc_alias_registered_under_attribute_name"
+  },
+  {
+   "sha": "25c6ee3360f30304eb8e2760ed7dfc61ae1abdf2",
+   "date": "2026-04-16",
+   "subject": "fix: add error handling for missing entry points in PipenCliRunPlugin",
+   "module": "pipen_cli_run/entry.py",
+   "kind": "code",
+   "test": "tests/property/test_properties.py::test_missing_entry_points_exits_with_message"
+  },
+  {
+   "sha": "32bdbef48fff11e664f1d625e23021c8064c9c68",
+   "date": "2024-02-05",
+   "subject": "test: fix tests for python3.11 (0.13.0)",
+   "module": "-",
+   "kind": "noncode",
+   "test": null,
+   "reason": "tests only"
+  },
+  {
+   "sha": "42a6d8e2ce1a5568dd8b8c5b2ed3ebcead832cc2",
+   "date": "2023-04-16",
+   "subject": "\ud83d\udc1b Fix tests",
+   "module": "pipen_cli_run/entry.py",
+   "kind": "code",
+   "test": "tests/property/test_properties.py::test_exec_command_does_not_require_pipen_args_install"
+  },
+  {
+   "sha": "e58af4ec1915e9d7bd3df308219dfe9af96d024d",
+   "date": "2023-01-25",
+   "subject": "\u2705 Fix test with pytest-xdist ^3",
+   "module": "-",
+   "kind": "noncode",
+   "test": null,
+   "reason": "tests only"
+  },
+  {
+   "sha": "b9a3f9fb113f22fd03ee0fc74f56932fb699812a",
+   "date": "2023-01-25",
+   "subject": "\ud83e\uddf9 Fix when Pipeline.defaults is None",
+   "module": "pipen_cli_run/pipeline.py",
+   "kind": "code",
+   "test": null,
+   "reason": "module removed: pipen_cli_run/pipeline.py was deleted in commit 1162f2f when Pipeline was replaced by pipen_args.ProcGroup; no current code path exercises Pipeline.defaults"
+  },
+  {
+   "sha": "b6399dec5b21a00054679030cdbe08487676169b",
+   "date": "2022-01-12",
+   "subject": "\ud83d\ude91 Fix when scanning modules for pipelines",
+   "module": "pipen_cli_run/entry.py",
+   "kind": "code",
+   "test": "tests/property/test_properties.py::test_module_scanning_ignores_callables_without_annotations"
+  },
+  {
+   "sha": "1c154af5458ddf0c1979c673f73df9fbe9f28acd",
+   "date": "2021-10-21",
+   "subject": "\ud83e\uddf9 Fix description not set for procs in help",
+   "module": "pipen_cli_run/utils.py",
+   "kind": "code",
+   "test": "tests/property/test_properties.py::test_proc_help_uses_docstring_short_summary"
+  }
+ ]
+}
