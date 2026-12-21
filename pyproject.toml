@@ -27,6 +27,7 @@ dev = [
     "pytest-cov>=6",
     "pytest-xdist>=3",
     "pytest-forked>=1",
+    "hypothesis>=6.141.1",
 ]
 
 [tool.uv]
