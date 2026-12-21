@@ -3,10 +3,10 @@ from __future__ import annotations
 
 import sys
 from typing import TYPE_CHECKING, List
+from importlib import metadata as importlib_metadata
 
 from pipen import Proc, Pipen, ProcGroup
 from pipen.cli import AsyncCLIPlugin
-from pipen.utils import importlib_metadata
 from pipen_args import ProcGroup as ArgsProcGroup
 
 from .version import __version__

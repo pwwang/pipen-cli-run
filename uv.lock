@@ -1499,6 +1499,7 @@ requires-dist = [{ name = "pipen-args", specifier = ">=1.2" }]
 [package.metadata.requires-dev]
 dev = [
     { name = "flake8", specifier = ">=7" },
+    { name = "hypothesis", specifier = ">=6,<7" },
     { name = "hypothesis", specifier = ">=6.141.1" },
     { name = "pytest", specifier = ">=8" },
     { name = "pytest-cov", specifier = ">=6" },
